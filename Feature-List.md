@@ -23,3 +23,10 @@
 ## SNode References/Instantiates
 
 <img src="https://github.com/heikob2/mps-simple-stuff/blob/dev/doc/images/1.1/SNode_ReferencesInstantiates.png" width="70%">
+
+## Model Statistics Tool
+
+<img src="https://github.com/heikob2/mps-simple-stuff/blob/dev/doc/images/1.2/Show_Model_Statistics.png" width="40%">
+<br/>
+<br/>
+<img src="https://github.com/heikob2/mps-simple-stuff/blob/dev/doc/images/1.2/Model_Statistics_Tool.png" width="40%">
